@@ -1,0 +1,18 @@
+Package: amon-messenger
+Architecture: amd64
+Version: 2.5.3
+Priority: optional
+Maintainer: 0x9Angel
+Installed-Size: 35985
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libasound2t64 | libasound2, libwebkit2gtk-4.1-0, libgtk-3-0
+Conflicts: crypto (<< 2.5.0~)
+Replaces: crypto (<< 2.5.0~)
+Filename: pool/main/a/amon-messenger/amon-messenger_2.5.3_amd64.deb
+Size: 15497062
+MD5sum: 6b7c79cc7fd27bb0808c20d24b963270
+SHA1: 7465d20fba9bfe782ccb710110493a9a5b18b8b2
+SHA256: e1a717d333f9082b5d6631b703adf9d254000e5ef4251cd4f8be36fe3f0205da
+SHA512: 1399fc9d48907f14c0fc0b8727315cfb2cf157fd214f474a7d5ca050bac8bb9380f5b0538e06f9e6f7ead63c6e5bcd14bc601078003ca962581fdf2682289e13
+Description: Amon Messenger — end-to-end encrypted messenger
+ (none)
+

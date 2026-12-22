@@ -1,0 +1,11 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 19:53:43 +0000
+Label: Amon Messenger
+Origin: Amon
+Suite: stable
+SHA256:
+ 6e2247d18c52ccf0bd4843cf2fd1f929084b917effd9bf97742e42c5e91084a9              735 main/binary-amd64/Packages
+ c6d7a43c9fd1728e1404054b2f31cb2ecdde3df87e8fb60761d6853450b3983d              492 main/binary-amd64/Packages.gz

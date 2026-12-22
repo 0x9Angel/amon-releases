@@ -1,0 +1,11 @@
+[amon-messenger]
+name=Amon Messenger
+baseurl=https://paquets.amon.network/rpm
+enabled=1
+autorefresh=1
+skip_if_unavailable=1
+gpgcheck=1
+repo_gpgcheck=1
+pkg_gpgcheck=1
+includepkgs=amon-messenger
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-amon

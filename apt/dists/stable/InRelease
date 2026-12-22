@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 19:53:43 +0000
+Label: Amon Messenger
+Origin: Amon
+Suite: stable
+SHA256:
+ 6e2247d18c52ccf0bd4843cf2fd1f929084b917effd9bf97742e42c5e91084a9              735 main/binary-amd64/Packages
+ c6d7a43c9fd1728e1404054b2f31cb2ecdde3df87e8fb60761d6853450b3983d              492 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEapljdM8cUOxoMwFSI6CKV/y5AMQFAmsq1UcACgkQI6CKV/y5
+AMT83w/9HmUYRAU2y11zsc/T7OOEIMqwera4s5CUPe9/+JvA3kz+Sl8bJ7LZL8YB
+jkbxJV35vOAhNTfV0pC0TnBUM6m4fOzLRHsq6AXJPe3Hjv4OvXW19vfomEDmPw55
+KNDoVXU8MVMyR8OpXyMjTWF6nmH7e2hqOiqOlt9+LJt8VFd6E4G4bJu/FTOAqS6W
+GWgexdMZ5dmRlqEtSRtssnRH0sWmWkTTN+cl5Ikr0NNdyl0MItzsy8R80oO9K6T4
+bpIuUK9MP2ddK8cgFNNFo5izKDpOFtsZzop02HyqiDwNNZmhXWpUWKBe7a2efssH
+KnNh8XwIL7qBxIyoPz/4pLuIxIlvV6X82rqYTGCK3qpO+iWyMe/3uoeEJZJP5DCV
+LHefVlXT9zTF6HhRLPioTySJiuqnEdedo/yejbOMGuUAOsC2d8gOJz2iUVLcSg3Z
+HZ3dO8dbjomwgo8BYwc2QVEAR0sGmirAJY9avK7l1VrvjHjtnlr+YHKYe8HkhEbC
+2gpIc54Aee8Sw5mYIcJXRPOZVSvcsViozKuIt8PUino/ifqqbh+2RqTgaINfdFDV
+OUwiyP4gJ64UEoNeHxFYIFQA9H9D362B0SIdrcDgD8o1ITzEtSL6vXtONLrpi631
++G03jSP8cJMTAS0taeXzAhgrSnH6k1ti8ej9DA0f2StOXIjoCuM=
+=liy2
+-----END PGP SIGNATURE-----

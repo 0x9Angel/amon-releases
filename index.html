@@ -1,0 +1,96 @@
+<!doctype html>
+<!--
+  SPDX-License-Identifier: AGPL-3.0-or-later OR LicenseRef-Amon-Commercial
+  Copyright (C) 2026 0x9Angel.
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Amon Messenger : les paquets Linux</title>
+<style>
+:root { color-scheme: light dark; --text: #1c1f23; --soft: #5b626b; --line: #d9dde2; --box: #f4f5f7; --link: #35608f; }
+@media (prefers-color-scheme: dark) { :root { --text: #e4e6e9; --soft: #a0a7b0; --line: #34383e; --box: #1e2125; --link: #8fb4dc; } }
+body { margin: 0 auto; max-width: 44rem; padding: 2.5rem 1.25rem 4rem; color: var(--text); font: 1rem/1.6 Inter, system-ui, sans-serif; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 0.75rem; }
+h2 { font-size: 1.15rem; margin: 2.25rem 0 0.5rem; }
+p { margin: 0.5rem 0; }
+a { color: var(--link); }
+code, pre { font-family: ui-monospace, monospace; font-size: 0.92em; }
+pre { margin: 0.75rem 0; padding: 0.75rem 1rem; overflow-x: auto; background: var(--box); border: 1px solid var(--line); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+ul { margin: 0.5rem 0; padding-left: 1.25rem; }
+th, td { padding: 0.5rem 0.75rem 0.5rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+.soft { color: var(--soft); }
+section + section { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<section>
+<h1>Amon Messenger : les paquets Linux</h1>
+<p>Ce site contient les dépôts de paquets d'Amon Messenger pour Linux (x86_64). Avec eux, la mise à jour habituelle de votre système met aussi l'application à jour.</p>
+<p class="soft">Version actuelle : 2.5.3.</p>
+
+<h2>Installer</h2>
+<pre>curl -fsSL https://paquets.amon.network/install.sh | bash</pre>
+<p>Pour lire le script avant de le lancer :</p>
+<pre>curl -fsSLO https://paquets.amon.network/install.sh
+less install.sh
+bash install.sh</pre>
+
+<h2>Mettre à jour</h2>
+<p>Après la commande d'installation, la mise à jour habituelle de votre système met aussi l'application à jour :</p>
+<table>
+<tr><th scope="row">Debian, Ubuntu et dérivés</th><td><code>sudo apt update &amp;&amp; sudo apt upgrade</code></td></tr>
+<tr><th scope="row">Fedora, RHEL 10 et dérivés</th><td><code>sudo dnf upgrade</code></td></tr>
+<tr><th scope="row">openSUSE Leap</th><td><code>sudo zypper update</code></td></tr>
+<tr><th scope="row">openSUSE Tumbleweed</th><td><code>sudo zypper dup</code></td></tr>
+<tr><th scope="row">Arch Linux et dérivés</th><td><code>sudo pacman -Syu</code></td></tr>
+</table>
+<p>Avec un fichier de la <a href="https://github.com/0x9Angel/amon-releases/releases/latest">page des versions</a>, qui ajoute lui aussi le dépôt, cela dépend du système :</p>
+<ul>
+<li><code>.deb</code> : le système met aussi l'application à jour.</li>
+<li><code>.rpm</code> sous Fedora et dérivés : le système aussi, une fois que vous avez accepté la clé ci-dessous.</li>
+<li><code>.rpm</code> sous RHEL 10 et dérivés, et sous openSUSE : le dépôt reste désactivé, et l'application se met à jour elle-même. La commande d'installation, lancée une fois, active le dépôt : le système s'en charge ensuite.</li>
+</ul>
+<p>Sous Fedora, avec le <code>.rpm</code> des versions 2.5.0 à 2.5.2, l'application ne peut pas se mettre à jour elle-même : lancez une fois la commande d'installation ci-dessus.</p>
+
+<h2>La clé qui signe ces paquets</h2>
+<p>De ces dépôts, votre système n'accepte que ce que cette clé a signé. Son empreinte :</p>
+<pre>6A99 6374 CF1C 50EC 6833 0152 23A0 8A57 FCB9 00C4</pre>
+<p>Qui pourrait changer ce site pourrait changer cette ligne. Avant une première installation, comparez-la avec une copie qui ne vient pas d'ici : celle de <a href="https://amon.network/">amon.network</a>, un site à part, ou celle d'une personne qui utilise déjà ces paquets. Si elles diffèrent, n'installez rien.</p>
+<p>Sous Fedora, après un <code>.rpm</code> installé à la main, dnf vous demande de faire confiance à cette clé, deux fois la première fois. Si l'empreinte est la même, répondez oui les deux fois. La commande d'installation vous évite cette question.</p>
+<p>N'acceptez aucune autre clé pour Amon Messenger.</p>
+<p>Fichiers : <a href="amon-archive-keyring.asc">amon-archive-keyring.asc</a>, <a href="amon-archive-keyring.gpg">amon-archive-keyring.gpg</a>.</p>
+</section>
+
+<section lang="en">
+<h1>Amon Messenger: Linux packages</h1>
+<p>This site holds the package repositories of Amon Messenger for Linux (x86_64). With them, the usual update of your system updates the app too.</p>
+
+<h2>Install</h2>
+<pre>curl -fsSL https://paquets.amon.network/install.sh | bash</pre>
+<p>To read the script first, download it with <code>curl -fsSLO</code>, open it, then run <code>bash install.sh</code>.</p>
+
+<h2>Update</h2>
+<p>After the install command, the usual update of your system updates the app too, as in the table above: <code>apt</code>, <code>dnf</code>, <code>zypper</code> or <code>pacman</code>.</p>
+<p>With a file of the <a href="https://github.com/0x9Angel/amon-releases/releases/latest">releases page</a>, which adds the repository too, it depends on the system:</p>
+<ul>
+<li><code>.deb</code>: the system updates the app too.</li>
+<li><code>.rpm</code> on Fedora and its derivatives: so does the system, once you have accepted the key below.</li>
+<li><code>.rpm</code> on RHEL 10 and its rebuilds, and on openSUSE: the repository stays off, and the app updates itself. The install command, run once, turns the repository on: the system then updates the app.</li>
+</ul>
+<p>On Fedora, with the <code>.rpm</code> of 2.5.0 to 2.5.2, the app cannot update itself: run the install command above once.</p>
+
+<h2>The key that signs these packages</h2>
+<p>From these repositories, your system accepts only what this key signed. Its fingerprint:</p>
+<pre>6A99 6374 CF1C 50EC 6833 0152 23A0 8A57 FCB9 00C4</pre>
+<p>Whoever could change this site could change that line. Before a first installation, compare it with a copy that does not come from here: the one of <a href="https://amon.network/">amon.network</a>, a separate site, or the one of someone who already uses these packages. If they differ, install nothing.</p>
+<p>On Fedora, after a <code>.rpm</code> installed by hand, dnf asks you to trust this key, twice the first time. If the fingerprint is the same, answer yes both times. The install command spares you the question.</p>
+<p>Accept no other key for Amon Messenger.</p>
+</section>
+</body>
+</html>
